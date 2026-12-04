@@ -2,7 +2,7 @@
 # Supplementary Materials for our submission to **Interspeech Conference 2026** 
 *"Informativity of high-frequency bands on the place of articulation shift in retroflex sibilants produced by children"*
 
-**DOI will be provided after the official publication of our accepted manuscript**
+**doi: 10.21437/Interspeech.2026-2606**
 
 **Supplementary materials are presented as follows:**
 
